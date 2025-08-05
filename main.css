@@ -1,0 +1,30 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+header {
+    text-align: center;
+    margin-top: 15%;
+    margin-bottom: 16px;
+}
+
+form {
+    text-align: center;
+}
+
+input, button {
+    padding: 8px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+ul {
+    text-align: center;
+}
+
+.riscado {
+    text-decoration: line-through;
+}
